@@ -1,0 +1,21 @@
+name: Modo
+domain: World Models
+area: wm-policy-eval
+subtype: "world-model fidelity, policy ranking, planar pushing"
+first_release_date: 2026-12
+description: "Open-source MuJoCo Push-T and Push-L tasks with exact ground-truth state. Its Fidelity Benchmark runs each policy in physics and closed-loop inside a learned world model, then compares the two policy rankings and each policy's scoring bias."
+task_count: "2 (Push-T, Push-L)"
+metric_count: "3 (Spearman rank correlation, MMRV, per-policy coverage gap)"
+robot_config_count: "1 (planar pusher)"
+modality: [RGB, state]
+setting: [sim]
+sim_backend: "MuJoCo"
+data_source:
+  size: "random-interaction and scripted-expert episodes; 1,000 Push-T expert episodes"
+  collection_method: mixed
+resources:
+  homepage: "https://huggingface.co/spaces/clickpclick/modo-pusht-env"
+  paper: ""
+  code: "https://github.com/CLICKPCLICK/modo-sim"
+  data: "https://huggingface.co/datasets/clickpclick/modo-pusht"
+  leaderboard: ""

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-labelledby="t d">
 <title id="t">Entries in this list by year of first release</title>
-<desc id="d">≤2017: 18, 2018: 5, 2019: 15, 2020: 18, 2021: 21, 2022: 22, 2023: 33, 2024: 61, 2025: 98, 2026: 70</desc>
+<desc id="d">≤2017: 18, 2018: 5, 2019: 15, 2020: 18, 2021: 21, 2022: 22, 2023: 33, 2024: 61, 2025: 98, 2026: 71</desc>
 <text x="38" y="220.0" text-anchor="end" font-size="11" fill="#6e6d68" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">0</text>
 <line x1="46" x2="746" y1="178.0" y2="178.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="38" y="182.0" text-anchor="end" font-size="11" fill="#6e6d68" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">20</text>
@@ -31,8 +31,8 @@
 <path d="M629.0,216 V33.8 Q629.0,29.8 633.0,29.8 H649.0 Q653.0,29.8 653.0,33.8 V216 Z" fill="#2a78d6"/>
 <text x="641.0" y="22.8" text-anchor="middle" font-size="12" font-weight="600" fill="#52514e" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">98</text>
 <text x="641.0" y="236" text-anchor="middle" font-size="12" fill="#6e6d68" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">2025</text>
-<path d="M699.0,216 V87.0 Q699.0,83.0 703.0,83.0 H719.0 Q723.0,83.0 723.0,87.0 V216 Z" fill="#2a78d6"/>
-<text x="711.0" y="76.0" text-anchor="middle" font-size="12" font-weight="600" fill="#52514e" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">70</text>
+<path d="M699.0,216 V85.1 Q699.0,81.1 703.0,81.1 H719.0 Q723.0,81.1 723.0,85.1 V216 Z" fill="#2a78d6"/>
+<text x="711.0" y="74.1" text-anchor="middle" font-size="12" font-weight="600" fill="#52514e" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">71</text>
 <text x="711.0" y="236" text-anchor="middle" font-size="12" fill="#6e6d68" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">2026</text>
 <line x1="46" x2="746" y1="216" y2="216" stroke="#c3c2b7" stroke-width="1"/>
 </svg>
