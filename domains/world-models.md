@@ -6,13 +6,13 @@
 
 # World Models & World-Action Models
 
-Benchmarks for learned simulators of the physical world, for world models that score robot policies, and for the physical plausibility of generated video. **26 entries.**
+Benchmarks for learned simulators of the physical world, for world models that score robot policies, and for the physical plausibility of generated video. **27 entries.**
 
 **Start here:** [PhyGenBench](#phygenbench) · [Physics-IQ](#physics-iq) · [VideoPhy-2](#videophy-2)
 
 *No embodied world-model benchmark is a settled standard yet; these are the common physical-plausibility tests for video generators.*
 
-**Sub-areas:** [Embodied World Models](#wm-embodied) (12) · [Policy Evaluation with World Models & WAM Benchmarks](#wm-policy-eval) (7) · [Physical Plausibility of Generated Video](#wm-physics) (7)
+**Sub-areas:** [Embodied World Models](#wm-embodied) (12) · [Policy Evaluation with World Models & WAM Benchmarks](#wm-policy-eval) (8) · [Physical Plausibility of Generated Video](#wm-physics) (7)
 
 Tags, columns and abbreviations are explained in [How to read the pages](../README.md#how-to-read-this-list).
 
@@ -96,6 +96,9 @@ Tags, columns and abbreviations are explained in [How to read the pages](../READ
 - <a id="worldfailbench"></a>**WorldFailBench** (2026) `Sim + Real` `new`: Tests whether world models used as policy evaluators reproduce how policies fail: the error type, the stage where it occurs, and the scene change at which success turns into failure. Reference rollouts come from LIBERO, RoboTwin and a real G1 humanoid.<br>
   *Resources*: [Paper](https://arxiv.org/abs/2610.33565) | [Code](https://github.com/DAXIAORobotics/WorldFailBench) ★3 | [Data](https://huggingface.co/datasets/ACERobotics/WorldFailBench)
 
+- <a id="modo"></a>**Modo** (2026) `Sim` `new`: Open-source MuJoCo Push-T and Push-L tasks with exact ground-truth state. Its Fidelity Benchmark runs each policy in physics and closed-loop inside a learned world model, then compares the two policy rankings and each policy's scoring bias.<br>
+  *Resources*: [Website](https://huggingface.co/spaces/clickpclick/modo-pusht-env) | [Code](https://github.com/CLICKPCLICK/modo-sim) | [Data](https://huggingface.co/datasets/clickpclick/modo-pusht)
+
 **Summary comparison**
 
 | Benchmark | Subtype | Task Count | Metric Count | Robot Configs | Modality | SIM | Data Source | Data Size |
@@ -107,6 +110,7 @@ Tags, columns and abbreviations are explained in [How to read the pages](../READ
 | [WMBench](#wmbench) | world models as policy evaluators | 8 manipulation task families | WMES + automatic video diagnostics | N/A (platform not named) | video, RGB, language, proprioceptive | Real world | Mixed | 2,989 paired trajectories (teleoperation and policy rollouts, about 1:1); 7,200 s test split |
 | [RoboTwin-Phys](#robotwin-phys) | WAM and VLA robustness | 50 bimanual tasks, 13 varied physical attributes | 1 | 1 (RoboTwin 2.0 dual-arm) | RGB, language, proprioceptive | RoboTwin 2.0 | Planner | 5,000 expert demonstrations (50 tasks x 100) with ground-truth physical parameters |
 | [WorldFailBench](#worldfailbench) | world models as policy evaluators | 3 over 32 manipulation tasks | failure-frequency error, cross-policy correlation, boundary agreement | 3 | video, RGB, language, proprioceptive | LIBERO, RoboTwin + real | Human labels | 6,900 reference rollouts (1,500 LIBERO, 5,000 RoboTwin, 400 real G1); 120 boundary pairs |
+| [Modo](#modo) | world-model fidelity, policy ranking | 2 (Push-T, Push-L) | 3 | 1 (planar pusher) | RGB, state | MuJoCo | Mixed | random-interaction and scripted-expert episodes; 1,000 Push-T expert episodes |
 
 <p align="right"><a href="#top">Back to top ↑</a></p>
 
