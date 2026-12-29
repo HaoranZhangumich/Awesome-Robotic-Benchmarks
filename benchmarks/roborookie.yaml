@@ -1,0 +1,22 @@
+name: RoboRookie
+domain: Manipulation
+area: bimanual
+subtype: "dual-arm, hidden-state search, eval-only"
+first_release_date: 2026-12-16
+venue: "arXiv 2026"
+description: "Eval-only photorealistic dual-arm tabletop manipulation benchmark for generalist multimodal agents in Isaac Sim. Covers five domestic hidden-state search tasks with unknown target counts (K >= 0) and autonomous stopping, plus two topological manipulation tasks, with VR teleoperation and a public leaderboard."
+task_count: "7 (5 search, 2 topological)"
+metric_count: "3 (success rate, completion rate, time-weighted SR)"
+robot_config_count: "1 (dual-arm ARX X5)"
+modality: [RGB, depth, proprioceptive, language]
+setting: [sim]
+sim_backend: "NVIDIA Isaac Sim (OpenUSD)"
+data_source:
+  size: "N/A (eval-only, no train split; 896 MB OpenUSD assets)"
+  collection_method: none
+resources:
+  homepage: ""
+  paper: "https://arxiv.org/abs/2612.26252"
+  code: "https://github.com/Elvin-yk/RoboRookie"
+  data: "https://huggingface.co/datasets/Elvinky/RoboRookie-Assets"
+  leaderboard: "https://github.com/Elvin-yk/RoboRookie#leaderboard"

@@ -25,7 +25,7 @@ Tags, columns and abbreviations are explained in [How to read the pages](../READ
 - <a id="assistax"></a>**Assistax** (2025) `Sim`: GPU-accelerated assistive-robotics benchmark in JAX and MuJoCo MJX where a robot arm and an active simulated human are trained together with multi-agent RL. Tests ad-hoc teamwork with held-out human policies that differ in disability and preference.<br>
   *Resources*: [Paper](https://arxiv.org/abs/2507.21638) (RLC 2026) | [Website](https://leohinckeldey.dev/assistax-project/) | [Code](https://github.com/assistive-autonomy/assistax) ★28 | [Data](https://huggingface.co/datasets/leohink/assistax-zoo)
 
-- <a id="openrobocare"></a>**OpenRoboCare** (2025) `Real` `new`: Multimodal real-world dataset of expert caregiving: 21 occupational therapists perform 15 activities-of-daily-living tasks (bathing, dressing, transfers, toileting, grooming) on two manikins, recorded with RGB-D, motion capture, eye gaze, tactile skin and annotations. Used to test pose estimation and task recognition for assistive robots.<br>
+- <a id="openrobocare"></a>**OpenRoboCare** (2025) `Real`: Multimodal real-world dataset of expert caregiving: 21 occupational therapists perform 15 activities-of-daily-living tasks (bathing, dressing, transfers, toileting, grooming) on two manikins, recorded with RGB-D, motion capture, eye gaze, tactile skin and annotations. Used to test pose estimation and task recognition for assistive robots.<br>
   *Resources*: [Paper](https://arxiv.org/abs/2511.13707) (IROS 2025) | [Website](https://emprise.cs.cornell.edu/robo-care/) | [Data](https://registry.opendata.aws/open-robo-care/)
 
 **Summary comparison**
