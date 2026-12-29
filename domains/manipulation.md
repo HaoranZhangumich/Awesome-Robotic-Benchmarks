@@ -6,11 +6,11 @@
 
 # Manipulation
 
-Task suites for robot arms and grippers, in simulation and on real hardware. **64 entries.**
+Task suites for robot arms and grippers, in simulation and on real hardware. **65 entries.**
 
 **Start here:** [RLBench](#rlbench) · [Meta-World](#meta-world) · [Franka Kitchen](#franka-kitchen) · [robomimic](#robomimic) · [CALVIN](#calvin) · [LIBERO](#libero) · [RoboTwin 2.0](#robotwin-2-0) · [RoboCasa](#robocasa) · [NIST Assembly Task Boards](#nist-assembly-task-boards) · [PartNet-Mobility](#partnet-mobility-sapien) · [SoftGym](#softgym) · [YCB Object and Model Set](#ycb-object-and-model-set) · [GraspNet-1Billion](#graspnet-1billion)
 
-**Sub-areas:** [Tabletop & Language-Conditioned](#tabletop) (18) · [Bimanual](#bimanual) (9) · [Mobile & Household](#mobile) (10) · [Assembly & Contact-Rich](#contact-rich) (8) · [Articulated Objects](#articulated) (3) · [Deformable Objects & Garments](#deformable) (6) · [Tactile](#tactile) (5) · [Grasping](#grasping) (5)
+**Sub-areas:** [Tabletop & Language-Conditioned](#tabletop) (18) · [Bimanual](#bimanual) (10) · [Mobile & Household](#mobile) (10) · [Assembly & Contact-Rich](#contact-rich) (8) · [Articulated Objects](#articulated) (3) · [Deformable Objects & Garments](#deformable) (6) · [Tactile](#tactile) (5) · [Grasping](#grasping) (5)
 
 Tags, columns and abbreviations are explained in [How to read the pages](../README.md#how-to-read-this-list).
 
@@ -124,6 +124,9 @@ Tags, columns and abbreviations are explained in [How to read the pages](../READ
 - <a id="duobench"></a>**DuoBench** (2026) `Sim + Real` `new`: Reproducible bimanual benchmark on the Franka FR3 Duo: 11 MuJoCo tasks in four coordination categories, four of them replicated on real hardware with 3D-printable assets. Stage-based evaluation shows where a policy fails, not only whether it succeeds.<br>
   *Resources*: [Paper](https://arxiv.org/abs/2606.11901) | [Website](https://duobench.github.io/) | [Code](https://github.com/RobotControlStack/duobench) ★27 | [Data](https://huggingface.co/datasets/RobotControlStack/duobench)
 
+- <a id="roborookie"></a>**RoboRookie** (2026) `Sim` `new`: Eval-only photorealistic dual-arm tabletop manipulation benchmark for generalist multimodal agents in Isaac Sim. Covers five domestic hidden-state search tasks with unknown target counts (K >= 0) and autonomous stopping, plus two topological manipulation tasks, with VR teleoperation and a public leaderboard.<br>
+  *Resources*: [Paper](https://arxiv.org/abs/2612.26252) | [Code](https://github.com/Elvin-yk/RoboRookie) | [Data](https://huggingface.co/datasets/Elvinky/RoboRookie-Assets) | [Leaderboard](https://github.com/Elvin-yk/RoboRookie#leaderboard)
+
 **Summary comparison**
 
 | Benchmark | Subtype | Task Count | Metric Count | Robot Configs | Modality | SIM | Data Source | Data Size |
@@ -137,6 +140,7 @@ Tags, columns and abbreviations are explained in [How to read the pages](../READ
 | [RoboEval](#roboeval) | bimanual, behavioural metrics | 8 task families (30 variations) | 4 groups | 1 (bimanual Franka Panda) | RGB, proprioceptive | MuJoCo | Human demos | 3,000+ human demonstrations (VR teleoperation) |
 | [BiCoord](#bicoord) | bimanual, long-horizon | 18 | 3 | 1 (dual-arm robot from RoboTwin 2.0) | RGB, proprioceptive, language | SAPIEN (RoboTwin 2.0) | Planner | 100 scripted trajectories per task (1,800 total), with stage annotations |
 | [DuoBench](#duobench) | bimanual, sim and real | 11 in simulation | 3 | 1 | RGB, proprioceptive, language | MuJoCo (Robot Control Stack) + real | Human demos | 750 teleoperated episodes (50 per task: 11 sim + 4 real) |
+| [RoboRookie](#roborookie) | dual-arm, hidden-state search, eval-only | 7 (5 search, 2 topological) | 3 | 1 (dual-arm ARX X5) | RGB, depth, proprioceptive, language | NVIDIA Isaac Sim (OpenUSD) | - | N/A (eval-only, no train split; 896 MB OpenUSD assets) |
 
 <p align="right"><a href="#top">Back to top ↑</a></p>
 
@@ -160,7 +164,7 @@ Tags, columns and abbreviations are explained in [How to read the pages](../READ
 - <a id="behavior-challenge"></a>**BEHAVIOR Challenge** (2025) `Sim`: Annual challenge on BEHAVIOR-1K: a policy must complete full-length household activities with a bimanual mobile manipulator in OmniGibson, from onboard RGB-D and proprioception. 50 tasks at NeurIPS 2025; 100 tasks in 7 scenes at CoRL 2026, scored on hidden test instances.<br>
   *Resources*: [Website](https://behavior.stanford.edu/challenge/) | [Code](https://github.com/StanfordVL/BEHAVIOR-1K) ★1.8k | [Data](https://huggingface.co/datasets/behavior-1k/2026-challenge-demos) | [Leaderboard](https://huggingface.co/spaces/behavior-1k/2026-challenge-leaderboard)
 
-- <a id="robobenchmart"></a>**RoboBenchMart** (2025) `Sim` `new`: Retail dark-store benchmark: a Fetch mobile manipulator picks grocery items into a basket, moves them between shelves and opens or closes fridges and showcases in procedurally generated stores. Tests whether generalist VLAs fine-tuned on motion-planned data cope with dense shelf clutter.<br>
+- <a id="robobenchmart"></a>**RoboBenchMart** (2025) `Sim`: Retail dark-store benchmark: a Fetch mobile manipulator picks grocery items into a basket, moves them between shelves and opens or closes fridges and showcases in procedurally generated stores. Tests whether generalist VLAs fine-tuned on motion-planned data cope with dense shelf clutter.<br>
   *Resources*: [Paper](https://arxiv.org/abs/2511.10276) | [Website](https://emb-ai.github.io/RoboBenchMart/) | [Code](https://github.com/emb-ai/RoboBenchMart) ★86 | [Data](https://huggingface.co/datasets/emb-ai/RoboBenchMart_demo_envs)
 
 - <a id="molmospaces"></a>**MolmoSpaces** (2026) `Sim` `new`: Open ecosystem of 230k indoor scenes and 130k annotated objects (48k manipulable, 42M grasps), usable in MuJoCo, Isaac and ManiSkill. Its MolmoSpaces-Bench evaluates policies zero-shot on 8 navigation and manipulation tasks in unseen scenes and reports strong sim-to-real correlation; public leaderboard.<br>
@@ -209,7 +213,7 @@ Tags, columns and abbreviations are explained in [How to read the pages](../READ
 - <a id="reassemble"></a>**REASSEMBLE** (2025) `Real`: Multimodal dataset for contact-rich assembly and disassembly on NIST Task Board 1: 4,551 haptically teleoperated demonstrations of pick, insert, remove and place on 17 objects, recorded with multi-view RGB, an event camera, force-torque, audio and proprioception. Benchmarked on action segmentation, motion policy learning and execution monitoring.<br>
   *Resources*: [Paper](https://arxiv.org/abs/2502.05086) (RSS 2025) | [Website](https://tuwien-asl.github.io/REASSEMBLE_page/) | [Code](https://github.com/TUWIEN-ASL/REASSEMBLE) ★38 | [Data](https://researchdata.tuwien.ac.at/records/0ewrv-8cb44)
 
-- <a id="roco-challenge"></a>**RoCo Challenge** (2025) `Sim + Real` `new`: Challenge on long-horizon planetary gearbox assembly with Galaxea dual-arm robots, scored step by step in three scenarios (from scratch, resuming a partial assembly, error recovery), first in Isaac Sim and then on real hardware. The first edition drew 60+ teams; a second was organised for IROS 2026.<br>
+- <a id="roco-challenge"></a>**RoCo Challenge** (2025) `Sim + Real`: Challenge on long-horizon planetary gearbox assembly with Galaxea dual-arm robots, scored step by step in three scenarios (from scratch, resuming a partial assembly, error recovery), first in Isaac Sim and then on real hardware. The first edition drew 60+ teams; a second was organised for IROS 2026.<br>
   *Resources*: [Paper](https://arxiv.org/abs/2603.15469) (AAAI 2026 workshop challenge) | [Website](https://rocochallenge.github.io/RoCo-AAAI2026/) | [Code](https://github.com/rocochallenge/gearboxAssembly) ★34 | [Leaderboard](https://rocochallenge.github.io/RoCo-AAAI2026/leaderboard.html)
 
 - <a id="contactbench-1-0"></a>**ContactBench 1.0** (2026) `Sim + Real` `new`: Benchmark of 36 everyday contact-rich tasks built around eight skills (thin-object, multi-object and clutter grasping, constrained placing, in-hand repositioning, extrinsic contact, articulated mechanisms, insertion). Over 40 3D-printable assets each have a matching simulation model, so tasks can be reproduced across labs and in simulation.<br>
